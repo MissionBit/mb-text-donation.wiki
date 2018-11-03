@@ -10,3 +10,8 @@ Payment References:
 Python References:
 
 * [Flask](http://flask.pocoo.org/)
+
+CSS:
+
+* [Responsive Web Design Basics](https://developers.google.com/web/fundamentals/design-and-ux/responsive/)
+* [Screen Sizes](http://screensiz.es/)
