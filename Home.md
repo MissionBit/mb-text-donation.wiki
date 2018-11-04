@@ -16,9 +16,12 @@ CSS:
 * [Responsive Web Design Basics](https://developers.google.com/web/fundamentals/design-and-ux/responsive/)
 * [Screen Sizes](http://screensiz.es/)
 
-Reference donation stuff:
+Reference donation pages:
 
 * [code.org](https://donate.code.org/give/141992/#!/donation/checkout) (Online donation, powered by Classy)
 * [girlswhocode ways to give](https://girlswhocode.com/fundraise/) (accordion with multiple methods)
 * [girlswhocode mail donation form](https://3zjc852t4swp1lmezl171oga-wpengine.netdna-ssl.com/wp-content/uploads/2017/12/Donation-Form.pdf)
 * [girlswhocode wire instructions](https://3zjc852t4swp1lmezl171oga-wpengine.netdna-ssl.com/wp-content/uploads/2017/12/Wire-Transfer-Instructions-1.pdf)
+* [charity:water](https://www.charitywater.org/donate) - Stripe Elements and PayPal integrations (looks like monthly also supports ACH)
+* [archive.org](https://archive.org/donate/) - Stripe Checkout and PayPal integrations
+* [eff.org](https://supporters.eff.org/donate/join-eff-today)
