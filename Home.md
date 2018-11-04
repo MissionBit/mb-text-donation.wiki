@@ -25,3 +25,5 @@ Reference donation pages:
 * [charity:water](https://www.charitywater.org/donate) - Stripe Elements and PayPal integrations (looks like monthly also supports ACH)
 * [archive.org](https://archive.org/donate/) - Stripe Checkout and PayPal integrations
 * [eff.org](https://supporters.eff.org/donate/join-eff-today)
+* [wikimedia.org](https://donate.wikimedia.org)
+* [wikimedia ways to give](https://donate.wikimedia.org/wiki/Ways_to_Give)
