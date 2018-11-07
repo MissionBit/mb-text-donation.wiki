@@ -7,6 +7,12 @@ Payment References:
 * [Creating Charges](https://stripe.com/docs/charges)
 * [Payment Requests using Stripe and Apple Pay](https://aaronparecki.com/2017/12/10/8/payment-request) (blog post)
 
+Email References:
+
+* [Sendgrid Dynamic Transactional Templates](https://sendgrid.com/docs/ui/sending-email/how-to-send-an-email-with-dynamic-transactional-templates/)
+* [Sendgrid Python v3 API Example](https://sendgrid.com/docs/for-developers/sending-email/v3-python-code-example/)
+* [Sendgrid Mail Send API](https://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/index.html)
+
 Python References:
 
 * [Flask](http://flask.pocoo.org/)
