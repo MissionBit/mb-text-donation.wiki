@@ -12,6 +12,7 @@ Email References:
 * [Sendgrid Dynamic Transactional Templates](https://sendgrid.com/docs/ui/sending-email/how-to-send-an-email-with-dynamic-transactional-templates/)
 * [Sendgrid Python v3 API Example](https://sendgrid.com/docs/for-developers/sending-email/v3-python-code-example/)
 * [Sendgrid Mail Send API](https://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/index.html)
+* [Sendgrid Receipt Template Example](https://github.com/sendgrid/email-templates/tree/master/dynamic-templates/receipt)
 
 Python References:
 
