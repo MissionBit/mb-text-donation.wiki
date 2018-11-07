@@ -14,6 +14,10 @@ Email References:
 * [Sendgrid Mail Send API](https://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/index.html)
 * [Sendgrid Receipt Template Example](https://github.com/sendgrid/email-templates/tree/master/dynamic-templates/receipt)
 
+Azure:
+
+* [Background Jobs - WebJobs](https://docs.microsoft.com/en-us/azure/architecture/best-practices/background-jobs#azure-web-apps-and-webjobs)
+
 Python References:
 
 * [Flask](http://flask.pocoo.org/)
